@@ -1,1 +1,1 @@
-Welcome to the archived-messaging-client wiki!!!!
+Welcome to the archived-messaging-client wiki!
